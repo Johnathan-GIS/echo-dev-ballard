@@ -61,7 +61,8 @@ GitHub repository URL
  34.173.171.38
  A link showing my SSH connection
  https://github.com/Johnathan-GIS/echo-dev-ballard/issues/1
- 
+ app deployed
+ https://jonathan.barrycumbie.com/
  
  
  
