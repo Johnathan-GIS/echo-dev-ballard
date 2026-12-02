@@ -61,6 +61,13 @@ new-dev-ballard/
 * https://console.cloud.google.com/compute/instances?project=analog-pilot-472419-v7
 * GCP static external IP Address 
 * 34.173.171.38
+* ## SSH Access Verification
+
+* I successfully connected to my GCP VM from my local
+* computer using SSH key authentication.
+
+* Both my public SSH key and the instructor's
+* student-key.pub are authorized through GCP VM metadata.
 * A link showing my SSH connection
 * https://github.com/Johnathan-GIS/echo-dev-ballard/issues/1
 * app deployed
