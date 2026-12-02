@@ -37,30 +37,26 @@ Key features added:
 * CSS & UI: Bootstrap 5 framework combined with custom styles (styles/style.css)[cite: 1, 2].
 * Data Storage: JSON data files (data/destinations.json, data/users.json) managed via sessionStorage[cite: 1, 4, 7, 8].
 ## Project Structure
-new-dev-ballard/
-├── data/
-│   ├── destinations.json   # Destination records
-│   └── users.json          # Authentication credentials
-├── images/                 # App imagery & assets
-├── pages/
-│   └── signin.html         # Sign in & registration page
-├── scripts/
-│   ├── private-signin.js   # Route protection script
-│   └── signin.js           # Authentication & registration logic
-├── styles/
-│   └── style.css           # Custom stylesheets
-├── index.html              # Homepage & main dashboard
-└── README.md               # Project documentation
-
+echo-dev-ballard
+your-repo/
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   └── ...
+└── docs/
+    └── README.md
 ## ECHO Deployment 
 * GitHub repository URL
 * https://github.com/Johnathan-GIS/echo-dev-ballard
 * GitHub Pages application URL
 * https://github.com/Johnathan-GIS/echo-dev-ballard/settings/pages
-* GCP HTTPS subdomain URL 
-* https://console.cloud.google.com/compute/instances?project=analog-pilot-472419-v7
+* GCP HTTPS subdomain URL
+*  https://jonathan.barrycumbie.com/
+ 
 * GCP static external IP Address 
 * 34.173.171.38
+*  ssh -i gcp-echo johnathanballard5124@34.173.171.38
 * ## SSH Access Verification
 
 * I successfully connected to my GCP VM from my local
