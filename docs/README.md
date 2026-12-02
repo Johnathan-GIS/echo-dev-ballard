@@ -56,7 +56,7 @@ new-dev-ballard/
 * GitHub repository URL
 * https://github.com/Johnathan-GIS/echo-dev-ballard
 * GitHub Pages application URL
-* https://johnathan-gis.github.io/dev-delta-ballard-1.0/ 
+* https://github.com/Johnathan-GIS/echo-dev-ballard/settings/pages
 * GCP HTTPS subdomain URL 
 * https://console.cloud.google.com/compute/instances?project=analog-pilot-472419-v7
 * GCP static external IP Address 
